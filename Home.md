@@ -9,6 +9,8 @@ The US Census Bureau defines 3 distances in its delineation process:
 [Example: The Trenton urban area is fully contiguous with both New York--Jersey City--Newark and Philadelphia urban areas](https://github.com/Phylloxera/agglomUA/wiki/Example:-Fully-Contiguous-Urban-Areas)
 ### R code
 
-## Urban areas separated by 0.25 miles
+## Urban areas separated by 0.25 miles or less
 ## Urban areas separated by a hop
 ## Urban areas separated by a jump
+
+## 2020 Urban Agglomerations
