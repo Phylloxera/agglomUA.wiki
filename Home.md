@@ -4,7 +4,7 @@ During the last steps of urban area delineation, the US Census Bureau splits lar
 ## Distances used to delineate urban areas
 The US Census Bureau defines 3 distances in its delineation process:
 * Before urban agglomeration splitting, Extended Block Agglomerations (EBAs) are combined that are separated by 0.25 miles-or-less.
-* Before splitting, EBAs may be combined if separated by a "hop" (0.5 miles) or a "jump" (1.5 miles).
+* Before splitting, EBAs may be combined if separated by a "hop" (0.5 miles) or a "jump" (1.5 miles). Hops and jumps are road distances and once a jump has been incorporated, no additional hops are allowed.
 ## Fully contiguous urban areas
 [Example: The Trenton urban area is fully contiguous with both New York--Jersey City--Newark and Philadelphia urban areas](https://github.com/Phylloxera/agglomUA/wiki/Example:-Fully-Contiguous-Urban-Areas)
 ### R code
@@ -17,7 +17,7 @@ Example: The San Francisco--Oakland urban area is separated from the Concord--Wa
 ## Urban areas separated by a jump
 Example: The Philadelphia urban area is separated from the Bel Air--Aberdeen urban area by 0.91 miles, which is separated from the Baltimore urban area by 0.16 miles, which is fully contiguous with the Washington--Arlington urban area (New York City to Washington DC corridor).
 ## 2020 Urban Agglomerations
-Top 10 using only the EBA distance for combining:
+Top 10 using only the EBA distance (0.25 miles) for combining:
 
 |UACE|NAME|POP|HOUSING|
 |----|----|---|-------|
