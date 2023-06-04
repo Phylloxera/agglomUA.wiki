@@ -17,8 +17,19 @@ Example: The San Francisco--Oakland urban area is separated from the Concord--Wa
 ## Urban areas separated by a jump
 Example: The Philadelphia urban area is separated from the Bel Air--Aberdeen urban area by 0.91 miles, which is separated from the Baltimore urban area by 0.16 miles, which is fully contiguous with the Washington--Arlington urban area (New York City to Washington DC corridor).
 ## 2020 Urban Agglomerations
+2020 EBA combined urban areas:
 Top 10 using only the EBA distance (0.25 miles) for combining:
 
-|UACE|NAME|POP|HOUSING|
-|----|----|---|-------|
+|NAME|POP|
+|----|---|
+|New York--Jersey City--Newark, NY--NJ|29625539|
+|Los Angeles--Long Beach--Anaheim, CA|15578610|
+|Chicago, IL--IN|9253503|
+|Washington--Arlington, DC--VA--MD|7730581|
+|Boston, MA--NH|7294204|
+|Miami--Fort Lauderdale, FL|7262693|
+|Dallas--Fort Worth--Arlington, TX|6741427|
+|Houston, TX|6489402|
+|Tampa--St. Petersburg, FL|5956357|
+|San Francisco--Oakland, CA|5353379|
 
