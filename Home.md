@@ -10,12 +10,15 @@ The US Census Bureau defines 3 distances in its delineation process:
 ### R code
 
 ## Urban areas separated by 0.25 miles or less
+Example: The Tampa--St. Petersburg urban area is separated from the Lakeland urban area by 0.2 miles, which is separated from the Winter Haven urban area by 0.1 miles, which is fully contiguous with the Four Corners urban area, which is fully contiguous with the Orlando urban area.
+
 ## Urban areas separated by a hop
+Example: The San Francisco--Oakland urban area is separated from the Concord--Walnut Creek urban area by 0.32 miles.
 ## Urban areas separated by a jump
-
+Example: The Philadelphia urban area is separated from the Bel Air--Aberdeen urban area by 0.91 miles, which is separated from the Baltimore urban area by 0.16 miles, which is fully contiguous with the Washington--Arlington urban area (New York City to Washington DC corridor).
 ## 2020 Urban Agglomerations
+Top 10 using only the EBA distance for combining:
 
-|UACE|NAME|POP|HOUSING|AREALAND|AREALANDSQMI|AREAWATER|AREAWATERSQMI|POPDEN|EABCOMBINED|UACES|
-|----|----|---|-------|--------|------------|---------|-------------|------|-----------|-----|
-|63217|New York--Jersey City--Newark, NY--NJ|29625539|11911770|19050353308|7355.38284656145|817278376|315.552958546526|4027.73582531459|Birdsboro--Amity, PA; East Hampton North--Springs--Northwest Harbor, NY; Ridgefield, CT; Middletown, DE; Vineland, NJ; Danbury, CT--NY; Waterbury, CT; Reading, PA; Trenton, NJ; Lancaster--Manheim, PA; Springfield, MA--CT; New Haven, CT; Bridgeport--Stamford, CT--NY; Hartford, CT; Philadelphia, PA--NJ--DE--MD|07770, 25658, 74837, 56845, 90730, 22096, 92485, 73693, 88462, 47530, 83926, 62407, 10162, 37243, 69076|
-|51445|Los Angeles--Long Beach--Anaheim, CA|15578610|5453319|6587183787|2543.32598722465|61127582|23.6014923621268|6125.2903002811|Camarillo, CA; Simi Valley, CA; Thousand Oaks, CA; Mission Viejo--Lake Forest--Laguna Niguel, CA; Riverside--San Bernardino, CA|12754, 82144, 87490, 57709, 75340|
+|UACE|NAME|POP|HOUSING|
+|----|----|---|-------|
+
