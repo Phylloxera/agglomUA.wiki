@@ -34,4 +34,4 @@ Top 10 using only the EBA distance (0.25 miles) for combining:
 |San Francisco--Oakland, CA|5353379|
 
 ## Gravity Model
-An example of gravitational modeling is provided in the demo. This analyzes which nearest neighbor urban pairs are likely to agglomerate in the future.
+An example of gravitational modeling is provided in the demo under the code tab. This analyzes which nearest neighbor urban pairs are likely to agglomerate in the future.
